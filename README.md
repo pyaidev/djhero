@@ -1,5 +1,12 @@
 # djhero
 
+[![PyPI version](https://img.shields.io/pypi/v/djhero.svg)](https://pypi.org/project/djhero/)
+[![Python versions](https://img.shields.io/pypi/pyversions/djhero.svg)](https://pypi.org/project/djhero/)
+[![Django versions](https://img.shields.io/badge/django-4.0%20%7C%204.1%20%7C%204.2%20%7C%205.0%20%7C%205.1-green.svg)](https://pypi.org/project/djhero/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Downloads](https://img.shields.io/pypi/dm/djhero.svg)](https://pypi.org/project/djhero/)
+[![GitHub stars](https://img.shields.io/github/stars/pyaidev/djhero.svg?style=social)](https://github.com/pyaidev/djhero)
+
 > Powerful decorators & utilities for Django developers. One package, zero hassle.
 
 Stop installing 5+ different packages for common Django patterns. `djhero` gives you **24 decorators, 5 utilities, and 5 signals** — all production-ready.
