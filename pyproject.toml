@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "djhero"
+version = "0.2.0"
+description = "Powerful decorators & utilities for Django developers. Rate limiting, caching, auth, CORS, pagination, retry & more in one package."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "djhero team"},
+]
+keywords = ["django", "decorators", "rate-limit", "cache", "auth", "timeout"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Framework :: Django :: 4.0",
+    "Framework :: Django :: 4.1",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.0",
+    "Framework :: Django :: 5.1",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "Django>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/pyaidev/djhero"
+Documentation = "https://github.com/pyaidev/djhero#readme"
+Repository = "https://github.com/pyaidev/djhero"
+Issues = "https://github.com/pyaidev/djhero/issues"
+
+[tool.setuptools.packages.find]
+include = ["djhero*"]
